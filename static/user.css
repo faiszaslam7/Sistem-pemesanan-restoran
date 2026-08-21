@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+img{
+    width: 98vw;
+    height: 500px;
+    margin-top: 30px;
+}
+
+#deskripsi{
+    width: 50%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#head h1{
+    color: #FF7D29;
+}
+
+#head p{
+    width: auto;
+    color: #FF7D29;
+    font-weight: bold;
+}
+
+#choose{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    margin-bottom: 50px;
+    gap: 15px;
+}
+
+#choose p{
+    color: black;
+    font-weight: bold;
+}
+
+.pilih{
+    text-decoration: none;
+    width: 100px;
+    height: 30px;
+    border:  2px #FF7D29 solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border-radius: 10px;
+    color: #FF7D29;
+}
+
+.pilih:hover{
+    border:  2px black solid;
+    color: black;
+    background-color: #FF7D29;
+}
+
+.wa{
+    text-decoration: none;
+    width: 100px;
+    height: 30px;
+    border:  2px white solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border-radius: 10px;
+    border:  2px rgb(40, 129, 40) solid;
+    color: rgb(40, 129, 40);
+    background-color: white;
+}
+
+.wa:hover{
+    border:  2px white solid;
+    color: white;
+    background-color: rgb(40, 129, 40);
+}
+

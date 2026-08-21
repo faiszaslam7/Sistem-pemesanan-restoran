@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='navbar.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='user.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='footer.css')}}">
+</head>
+<body>
+    <nav>
+        <h1 class="h1-navbar">MIEkir</h1>
+        <div id="navbar-button">
+            <a href="{{url_for('user_dashboard')}}">Beranda</a>
+            <a href="{{url_for('food')}}">Makanan</a>
+            <a href="{{url_for('drink')}}">Minuman</a>
+        </div>
+        <a id="logout" href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+
+    <img src="{{url_for('static',filename='dashboard_image.jpeg')}}" alt="Dashboard_image">
+    <div id="head">
+        <h1>Selamat Datang di MIEkir</h1>
+        <p>MIEkir: Pilihan Mie, Pilihan Hati!</p>
+    </div>
+    <p id="deskripsi">Selamat datang di MIEkir, surga bagi pecinta mie! Kami menghadirkan berbagai macam mie dari seluruh dunia, mulai dari rasa tradisional hingga kreasi modern yang unik. Dengan kualitas bahan terbaik dan harga yang ramah di kantong, MIEkir siap memanjakan lidah Anda kapan saja, di mana saja. Jelajahi menu kami, dan temukan mie favoritmu hari ini!</p>
+    <div id="choose">
+        <p>Pesan Sekarang!</p>
+        <a class="pilih" href="{{url_for('food')}}">Makanan</a>
+        <a class="pilih" href="{{url_for('drink')}}">Minuman</a>
+        <a class="wa" href="">WhatApps</a>
+    </div>
+
+    <footer>
+        <p>Copyright 2024</p>
+    </footer>
+
+</body>
+</html>

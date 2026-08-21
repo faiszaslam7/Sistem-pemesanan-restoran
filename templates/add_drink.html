@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Minuman</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='navbar_admin.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='add-edit.css')}}">
+</head>
+<body>
+    <h1>Tambah Minuman</h1>
+    <form method="post">
+        Nama Minuman: <input type="text" name="name" required><br>
+        Harga: <input type="number" name="price" required><br>
+        Gambar: <input type="text" name="image" required><br>
+        <div> 
+            <button class="button-nav" type="submit">Tambah</button>
+            <a class="button-nav" href="{{url_for('drink_admin')}}">batal</a>
+        </div>
+    </form>
+</body>
+</html>

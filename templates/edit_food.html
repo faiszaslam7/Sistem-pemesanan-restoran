@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Makanan</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='navbar_admin.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='add-edit.css')}}">
+</head>
+<body>
+    <h1>Edit Makanan</h1>
+    <form method="post">
+        Nama: <input type="text" name="name" value="{{ foods['name'] }}"><br>
+        Harga: <input type="number" name="price" value="{{ foods['price'] }}"><br>
+        Foto: <input type="text" name="image" value="{{ foods['image'] }}"><br>
+        <div>
+            <button class="button-nav" type="submit">Edit</button>
+            <a class="button-nav" href="{{url_for('food_admin')}}">batal</a>
+        </div>
+    </form>
+</body>
+</html>

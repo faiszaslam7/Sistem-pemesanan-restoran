@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Makanan</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='navbar.css')}}">
+    <link rel="stylesheet" type="text/css" href="{{url_for('static',filename='food-drink.css')}}">
+    <link rel="stylesheet" type="text/css" href="{{url_for('static',filename='footer.css')}}">
+</head>
+<body>
+    <nav>
+        <h1 class="h1-navbar">MIEkir</h1>
+        <div id="navbar-button">
+            <a href="{{url_for('user_dashboard')}}">Beranda</a>
+            <a href="{{url_for('food')}}">Makanan</a>
+            <a href="{{url_for('drink')}}">Minuman</a>
+        </div>
+        <a id="logout" href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+    <div id="board">
+        {% for drink in drinks %}
+        <div class="product">
+            <img src="{{ drink['image'] }}" alt="{{ drink['name'] }}">
+            <p class="name">{{ drink['name'] }}</p>
+            <p class="price">Rp.{{ drink['price'] }}</p>
+            <a class="wa" href="">WhatApps</a>
+        </div>
+        {% endfor %}
+        
+    </div>
+    <footer>
+        <p>Copyright 2024</p>
+    </footer>
+    
+</body>
+</html>

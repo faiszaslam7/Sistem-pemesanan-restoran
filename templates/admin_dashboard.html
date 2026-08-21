@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='admin_dashboard.css')}}">
+</head>
+<body>
+    <h1>Selamat datang</h1>
+    <p>Admin {{ current_user.username }}!</p>
+    <a href="{{url_for('food_admin')}}">Makanan</a>
+    <a href="{{url_for('drink_admin')}}">Minuman</a>
+    <a id="out" href="{{ url_for('logout') }}">Logout</a>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Admin</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='navbar_admin.css')}}">
+    <link rel="stylesheet" href="{{url_for('static',filename='food-drink_admin.css')}}">
+</head>
+<body>
+    <nav>
+        <div id="navbar-button">
+            <a class="button-nav" href="{{url_for('food_admin')}}">Makanan</a>
+            <a class="button-nav" href="{{url_for('drink_admin')}}">Minuman</a>
+        </div>
+        <a id="out" href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+
+    <div id="container">
+        <a class="button-nav" href="{{ url_for('add_food') }}">Tambah</a>
+        <div id="header">
+            <p style="width: 200px;">Gambar</p>
+            <p style="width: 170px">Nama Makanan</p>
+            <p style="width: 170px">Harga</p>
+            <p style="width: 110px">Aksi</p>
+        </div>
+        
+        {% for food in foods %}
+        <div class="content">
+            <img src="{{ food['image'] }}" alt="{{ food['name'] }}">
+            <p>{{ food['name'] }}</p>
+            <p>Rp.{{ food['price'] }}</p>
+            <div class="aksi">
+                <a class="button-nav" href="{{ url_for('edit_food', id=food['id']) }}">Edit</a>
+                <form action="{{ url_for('delete_food',id=food['id']) }}" method="post" style="display:inline;">
+                    <button id="out" type="submit">Delete</button>
+                </form>
+            </div>
+        </div>
+        {% endfor %}
+
+    </div>
+</body>
+</html>
+
+
+<!-- {% for food in foods %}
+<div class="product">
+    <img src="{{ food['image'] }}" alt="{{ food['name'] }}">
+    <p class="name">{{ food['name'] }}</p>
+    <p class="price">{{ food['price'] }}</p>
+    <a href="{{ url_for('edit_food', id=food['id']) }}">Edit</a>
+                <form action="{{ url_for('delete_food',id=food['id']) }}" method="post" style="display:inline;">
+                    <button type="submit">Delete</button>
+            </form>
+    
+</div>
+{% endfor %} -->
